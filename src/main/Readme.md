@@ -1,1 +1,1 @@
-![Screenshot 2025-11-04 120532.png](../../../../../OneDrive/Pictures/Screenshots/Screenshot%202025-11-04%20120532.png)
+src/main/java/lk/ijse/chatapplicationexample/images/Screenshot 2025-11-04 120532.png
